@@ -1,0 +1,213 @@
+{
+ "id": "w248",
+ "repo": "tokisho-rakushinfu",
+ "repository": "https://github.com/boku-kai/tokisho-rakushinfu",
+ "title": "董其昌 洛神賦",
+ "writer": "董其昌",
+ "script": "楷書",
+ "era": "明",
+ "country": "中国",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [],
+ "books": [
+  {
+   "dir": "ndl/853264",
+   "title": "洛神賦",
+   "year": 1884,
+   "source": "https://dl.ndl.go.jp/pid/853264",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/853264/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/853264/images/003.jpg",
+     "thumb": "ndl/853264/thumbs/003.jpg",
+     "frame": 3,
+     "original": "https://dl.ndl.go.jp/api/iiif/853264/R0000003",
+     "width": 3012,
+     "height": 3369,
+     "rect": [
+      187,
+      142,
+      2639,
+      3018
+     ]
+    },
+    {
+     "file": "ndl/853264/images/004.jpg",
+     "thumb": "ndl/853264/thumbs/004.jpg",
+     "frame": 4,
+     "original": "https://dl.ndl.go.jp/api/iiif/853264/R0000004",
+     "width": 3012,
+     "height": 3360,
+     "rect": [
+      181,
+      139,
+      2626,
+      3018
+     ]
+    },
+    {
+     "file": "ndl/853264/images/005.jpg",
+     "thumb": "ndl/853264/thumbs/005.jpg",
+     "frame": 5,
+     "original": "https://dl.ndl.go.jp/api/iiif/853264/R0000005",
+     "width": 3012,
+     "height": 3393,
+     "rect": [
+      196,
+      120,
+      2636,
+      3057
+     ]
+    },
+    {
+     "file": "ndl/853264/images/006.jpg",
+     "thumb": "ndl/853264/thumbs/006.jpg",
+     "frame": 6,
+     "original": "https://dl.ndl.go.jp/api/iiif/853264/R0000006",
+     "width": 3012,
+     "height": 3401,
+     "rect": [
+      196,
+      120,
+      2629,
+      3063
+     ]
+    },
+    {
+     "file": "ndl/853264/images/007.jpg",
+     "thumb": "ndl/853264/thumbs/007.jpg",
+     "frame": 7,
+     "original": "https://dl.ndl.go.jp/api/iiif/853264/R0000007",
+     "width": 3012,
+     "height": 3360,
+     "rect": [
+      175,
+      105,
+      2629,
+      3066
+     ]
+    },
+    {
+     "file": "ndl/853264/images/008.jpg",
+     "thumb": "ndl/853264/thumbs/008.jpg",
+     "frame": 8,
+     "original": "https://dl.ndl.go.jp/api/iiif/853264/R0000008",
+     "width": 3012,
+     "height": 3401,
+     "rect": [
+      202,
+      123,
+      2629,
+      3066
+     ]
+    },
+    {
+     "file": "ndl/853264/images/009.jpg",
+     "thumb": "ndl/853264/thumbs/009.jpg",
+     "frame": 9,
+     "original": "https://dl.ndl.go.jp/api/iiif/853264/R0000009",
+     "width": 3012,
+     "height": 3360,
+     "rect": [
+      187,
+      102,
+      2620,
+      3066
+     ]
+    },
+    {
+     "file": "ndl/853264/images/010.jpg",
+     "thumb": "ndl/853264/thumbs/010.jpg",
+     "frame": 10,
+     "original": "https://dl.ndl.go.jp/api/iiif/853264/R0000010",
+     "width": 3012,
+     "height": 3360,
+     "rect": [
+      187,
+      111,
+      2611,
+      3024
+     ]
+    },
+    {
+     "file": "ndl/853264/images/011.jpg",
+     "thumb": "ndl/853264/thumbs/011.jpg",
+     "frame": 11,
+     "original": "https://dl.ndl.go.jp/api/iiif/853264/R0000011",
+     "width": 3012,
+     "height": 3360,
+     "rect": [
+      202,
+      105,
+      2626,
+      3030
+     ]
+    },
+    {
+     "file": "ndl/853264/images/012.jpg",
+     "thumb": "ndl/853264/thumbs/012.jpg",
+     "frame": 12,
+     "original": "https://dl.ndl.go.jp/api/iiif/853264/R0000012",
+     "width": 3012,
+     "height": 3360,
+     "rect": [
+      205,
+      105,
+      2611,
+      3030
+     ]
+    },
+    {
+     "file": "ndl/853264/images/013.jpg",
+     "thumb": "ndl/853264/thumbs/013.jpg",
+     "frame": 13,
+     "original": "https://dl.ndl.go.jp/api/iiif/853264/R0000013",
+     "width": 3012,
+     "height": 3344,
+     "rect": [
+      1473,
+      139,
+      1319,
+      3030
+     ]
+    },
+    {
+     "file": "ndl/853264/images/014.jpg",
+     "thumb": "ndl/853264/thumbs/014.jpg",
+     "frame": 14,
+     "original": "https://dl.ndl.go.jp/api/iiif/853264/R0000014",
+     "width": 3012,
+     "height": 3336,
+     "rect": [
+      1482,
+      87,
+      1313,
+      3024
+     ]
+    }
+   ]
+  }
+ ],
+ "glyphs": {
+  "index": "glyphs/glyphs.json",
+  "count": 896,
+  "books": [
+   {
+    "book": "洛神賦 (1884 年の刊本)",
+    "year": "1884",
+    "source": "https://dl.ndl.go.jp/pid/853264",
+    "holder": "国立国会図書館",
+    "count": 896,
+    "scripts": {
+     "楷書": 896
+    }
+   }
+  ]
+ }
+}
